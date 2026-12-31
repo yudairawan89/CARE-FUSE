@@ -1,0 +1,7 @@
+PASS 150 epochs, 30 neural checkpoints, disjoint fit/dev/cal/test, risk certificate and all 68 confusion matrices; 4400 new test rows
+EXACT development.csv 4
+EXACT metrics.csv 68
+EXACT summary.csv 17
+EXACT intervals.csv 6
+EXACT calibration.csv.gz 1200
+EXACT predictions.csv.gz 4400

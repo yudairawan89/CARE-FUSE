@@ -1,0 +1,18 @@
+CARE development 0.4662965367965367
+CARE_blend development 0.47003896103896103
+CARE risk threshold 2.593959172566732 k 6 FP 6
+noTail risk threshold 3.2019956509272256 k 6 FP 6
+noGroup risk threshold 2.86792920033137 k 6 FP 6
+ERM risk threshold 3.101031025250753 k 6 FP 6
+static risk threshold 2.46538374821345 k 6 FP 6
+logistic risk threshold 4.008505722268728 k 6 FP 6
+tree risk threshold 3.7885213347933493 k 6 FP 6
+prior_blend risk threshold 5.748262134290522 k 6 FP 6
+prior_neural risk threshold 6.102574825286865 k 6 FP 6
+prior_tree risk threshold 5.841992783653805 k 6 FP 6
+stage2 risk threshold 5.693635688706071 k 6 FP 6
+XGen risk threshold 3.6794987 k 6 FP 6
+FullStack risk threshold 3.0710103925593604 k 6 FP 6
+CARE_blend risk threshold 2.9680130384699135 k 6 FP 6
+tfidf risk threshold 2.123262129885508 k 6 FP 6
+roberta risk threshold 4.814112663269043 k 6 FP 6

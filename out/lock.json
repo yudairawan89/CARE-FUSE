@@ -1,0 +1,130 @@
+{
+  "hashes": {
+    "model.py": "04dc1e77b50f732313703cbd00460e3bd86ba99cd3fc274dbe62dd444c408216",
+    "out/CARE_1121_4.pt": "68fbe49a1ef18f16426bab85149e4fb22e758240ca47257bd2195a3a919f0be7",
+    "out/CARE_1121_9.pt": "d22a040b47a39e5a511a7fa313965e3e5c58ec62757de26deed7312c29bf3c9b",
+    "out/CARE_1122_4.pt": "e9c0aacbd49018849af1c9a1acbe1b77646ba912eef209c1acab23423a6e088a",
+    "out/CARE_1122_9.pt": "e2913cb2205c6657cc0668a159421c54f0a112569e08f3889af27ed9510f07a5",
+    "out/CARE_1123_4.pt": "e16fbe1ecc87aca72fab1a59798306dd8edd054c7c37c63bed3856e1ff18e527",
+    "out/CARE_1123_9.pt": "40af738e50bfd93f983b6e46247d5e9857db68ba9e918fd99b7948d6d1c2e871",
+    "out/ERM_1121_4.pt": "4e1c734f748464f26453cc8e8c3fd69b61d9d6d82f2fbb5cb8ad7c145311cbd3",
+    "out/ERM_1121_9.pt": "2a078489b1cc317851d6d65fe83207ddb7c8a040419dc999bfb71cf49898830f",
+    "out/ERM_1122_4.pt": "bf11ed6afe2b0e50ff0fa1d735136a36f56c3eb48d0728c9768d76dd6bbc70d2",
+    "out/ERM_1122_9.pt": "9fdf12cf1cb0adc8b1a8efad7367485af0fb29486a0b7011f38c1185c79d4483",
+    "out/ERM_1123_4.pt": "bbd8112e96e06a3dc0b2246656ceafe9d2d77248e54ca9e16cabbe2e7db7c2da",
+    "out/ERM_1123_9.pt": "efacc55dcc61f7fb66347aed990d77157e3749558395357cf9c9b6cf007a82a3",
+    "out/logistic.joblib": "7f7b6eb935643f17073db0a5d34e109d74df4633a37cf73c20af50943ba6174d",
+    "out/noGroup_1121_4.pt": "ead51b50d48df94a32d8987ecf6a647118eb6874a8132f4050b125893b053325",
+    "out/noGroup_1121_9.pt": "5304848912fb7a2c79ffd4d6fa6ade4c1ee7b599b69abcb43521aa5bb23aa293",
+    "out/noGroup_1122_4.pt": "de1bc7f3c130bffdf4aaf0deae1f5833815b1f1b2431ee0389fbe4f39714ae64",
+    "out/noGroup_1122_9.pt": "8fff5e7525a3188e7635bc2842bb241b7ae97b80e992319b561550b761e5624f",
+    "out/noGroup_1123_4.pt": "142babae9c47bb188612393c9220ea8db57a7f4198725e9c4c0bf659c0775e4e",
+    "out/noGroup_1123_9.pt": "47e999efd4e4bb5153285465649c65ce7d3bec9ebd35f34cc966eedc6bce395e",
+    "out/noTail_1121_4.pt": "6a2d36b31a309287972319a82ab4b9623421842df4dd0be4ad5506220266c1c3",
+    "out/noTail_1121_9.pt": "d34a7879b6179593c641cad260bbd53f267fb5f3042693cfd08c807f1b475f18",
+    "out/noTail_1122_4.pt": "fa770776d442e715619d1940a4da9566caee4be4618853eee7425f4ddc98bd3b",
+    "out/noTail_1122_9.pt": "90e9a8012e6123f156cba59046b714c21624af71c80ec4ebd6da1560de23942b",
+    "out/noTail_1123_4.pt": "dcb5c1e7f13adca5df430835b1586e64f50846823e12520a8417510170f0c092",
+    "out/noTail_1123_9.pt": "36f80e3bc22e74cdcbeb0a651c7ea73ce992559b3a9ace4996ad1ce286a96572",
+    "out/static_1121_4.pt": "5440692209efdd2c1a565d5b43983721aa03b73c06dd3cc0a8a068a1a4d79542",
+    "out/static_1121_9.pt": "ea95ff6aa4382b35c1bd56d626c6f1c8bd985ffa550e4ab8b94b47a77b179844",
+    "out/static_1122_4.pt": "7da6a4440029c7389af3f2e84dee1df971fe68872f903ba7b5c251428e242e74",
+    "out/static_1122_9.pt": "a2b55907c20462f22d0c10c998663e556f1b7e03709e524c68c28de3947ae86d",
+    "out/static_1123_4.pt": "cc9d1c7f9d243f16f9d493aa2a567a9bc570e14b3b55e5fc97ee75a905a6930c",
+    "out/static_1123_9.pt": "3defd13acfb2fab00dedfd506a44dbd353e8bdb2252e44868e0d45bf2ec3b4db",
+    "out/tfidf.joblib": "aaeb6bba6a70d07d9554278a5bcd3aa6357514889fb654cb4d817ff98e9748ce",
+    "out/tree.joblib": "0a36bc8b72c0038d3ffb9efc7fc971e482ef1cd6f8f61026c3334a3d26b3c477",
+    "plan.json": "c5c9d31bb2922779665cdeffc60541d2e8993ff70f65d9ba3eb8d68b0326b598",
+    "policy.py": "3849538480bafbaa91c1ad23844a15ba139f94d1d7a698bd4152cb576fcb1714"
+  },
+  "selected": "CARE_blend",
+  "rules": {
+    "CARE": {
+      "threshold": 2.593959172566732,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "noTail": {
+      "threshold": 3.2019956509272256,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "noGroup": {
+      "threshold": 2.86792920033137,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "ERM": {
+      "threshold": 3.101031025250753,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "static": {
+      "threshold": 2.46538374821345,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "logistic": {
+      "threshold": 4.008505722268728,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "tree": {
+      "threshold": 3.7885213347933493,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "prior_blend": {
+      "threshold": 5.748262134290522,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "prior_neural": {
+      "threshold": 6.102574825286865,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "prior_tree": {
+      "threshold": 5.841992783653805,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "stage2": {
+      "threshold": 5.693635688706071,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "XGen": {
+      "threshold": 3.6794987,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "FullStack": {
+      "threshold": 3.0710103925593604,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "CARE_blend": {
+      "threshold": 2.9680130384699135,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "tfidf": {
+      "threshold": 2.123262129885508,
+      "k": 6,
+      "bound": 0.04505830769400162
+    },
+    "roberta": {
+      "threshold": 4.814112663269043,
+      "k": 6,
+      "bound": 0.04505830769400162
+    }
+  },
+  "alpha": 0.01,
+  "delta": 0.05,
+  "extra_hashes": {
+    "carecal_tfidf.csv.gz": "a2d4ec09687e5aa53315a94ae30a52739a55dc58a0bd8146fb8964e9f940bc96",
+    "carecal_roberta.csv.gz": "1483c11dc63fa871ce589abce93ef0fc223bcd4b5a07fcf2e2bb3b82acd9bad7",
+    "carecal_ids.csv.gz": "a637de0dc051d7418b87959021beafae9486cf16c86286a0e2d3ea83d4b6c07b"
+  }
+}

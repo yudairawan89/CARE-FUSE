@@ -1,0 +1,22 @@
+/workspace/scratch/77d125d3f8d1/cross/care/external_roberta.py:8: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+For migrations of users: 
+1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+see https://github.com/pytorch/ao/issues/2259 for more details
+  m=torch.ao.quantization.quantize_dynamic(m,{torch.nn.Linear},dtype=torch.qint8)
+carecal 0 4.479326248168945
+carecal 480 50.61236906051636
+carecal 960 87.4032895565033
+done carecal 1200 102.02563571929932
+caretest 0 3.3592898845672607
+caretest 480 39.828540563583374
+caretest 960 76.24871945381165
+caretest 1440 113.2126030921936
+caretest 1920 148.5765256881714
+caretest 2400 182.62137579917908
+caretest 2880 216.764808177948
+caretest 3360 251.08836126327515
+caretest 3840 285.32317447662354
+caretest 4320 320.1361222267151
+done caretest 4400 322.4008982181549

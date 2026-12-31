@@ -1,0 +1,22 @@
+careall
+style careall 9600
+/workspace/scratch/77d125d3f8d1/cross/extract.py:12: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+For migrations of users: 
+1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+see https://github.com/pytorch/ao/issues/2259 for more details
+  return torch.ao.quantization.quantize_dynamic(m.eval(),{nn.Linear},dtype=torch.qint8)
+careall 0 6.151595115661621
+pred careall (9600, 2)
+careall 1280 23.24768567085266
+aux careall 9600
+careall 2560 40.1765353679657
+careall 3840 60.27543330192566
+careall 5120 79.5765872001648
+careall 6400 99.02854752540588
+careall 7680 116.54915356636047
+careall 8960 137.5770308971405
+careall done 9600 156.1527190208435
+reference careall 9600
+scored careall 9600
