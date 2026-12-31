@@ -1,0 +1,28 @@
+{
+  "representation_dimension": 354,
+  "model_feature_dimension": 363,
+  "style_indices": [
+    0,
+    257
+  ],
+  "PCA_indices": [
+    258,
+    353
+  ],
+  "evidence_order": [
+    "FullStack",
+    "lex",
+    "shape",
+    "XGen",
+    "Control",
+    "CX",
+    "AB",
+    "Aux"
+  ],
+  "evidence_transform": "clip(-score,-10,10)/4",
+  "margin_transform": "clip(base,-12,12)/4",
+  "label": {
+    "0": "AI involvement",
+    "1": "human"
+  }
+}

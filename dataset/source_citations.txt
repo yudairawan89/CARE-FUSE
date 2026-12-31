@@ -1,0 +1,2 @@
+CHEAT: Yu et al. (2025). https://doi.org/10.1109/TBDATA.2025.3536929
+SciDet-Bench: https://arxiv.org/abs/2612.35160 ; https://huggingface.co/datasets/SpeedAI-Lab/SciDet-Bench
